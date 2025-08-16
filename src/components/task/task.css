@@ -1,0 +1,53 @@
+.task-item {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    border-radius: 16px;
+    background-color: #363638;
+}
+
+.task-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.task-priority {
+    font-size: 14px;
+    height: 24px;
+    width: 100px;
+    border-radius: 12px;
+    color: white;
+    margin-right: 12px;
+}
+
+.low {
+    background-color: rgba(73, 105, 141, 0.5);
+    border: solid 2px rgb(73, 102, 135);
+}
+
+.medium {
+    background-color: rgba(173, 134, 19, 0.5);
+    border: solid 2px rgb(171, 135, 25);
+}
+
+.high {
+    background-color: rgba(86, 27, 27, 0.5);
+    border: solid 2px rgb(165, 18, 18);
+}
+
+.task-title {
+    flex-grow: 1;
+    color: white;
+    font-weight: 600;
+}
+
+.delete-task {
+    background-color: rgba(49, 30, 30, 0.5);
+    border: 1px solid rgb(95, 59, 59);
+    border-radius: 18px;
+    color: #ffc4c4;
+    font-size: 14px;
+}
